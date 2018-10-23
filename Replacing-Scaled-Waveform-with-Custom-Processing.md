@@ -4,7 +4,9 @@ The Waveform Processing Custom Device has been documented with bookmarks to indi
 
 ![ScaledBookmarksToDo](https://github.com/NIVeriStandAdd-Ons/Waveform-Processing-Custom-Device/blob/master/Documentation/images/ScaledBookmarksToDo.jpg)
 
-From this window, you can double click in any of the bookmarks to take you to the specific location where the change needs to be made. Most of the changes imply simply renaming elements with something that is representative for your custom processing as it will happen in the global _Constants.vi_ for many of its elements. The image below shows an example of how the Contants Tab of this global would look like after making all your changes. As it can be seen, >Scaled> has been replaced with >myProcessing>.  
+From this window, you can double click in any of the bookmarks to take you to the specific location where the change needs to be made. Most of the changes imply simply renaming elements with something that is representative for your custom processing as it will happen in the global _Constants.vi_ for many of its elements. The image below shows an example of how the Contants Tab of this global would look like after making all your changes. As it can be seen, 'Scaled' has been replaced with 'myProcessing'. 
+
+![ConstantsChanged](https://github.com/NIVeriStandAdd-Ons/Waveform-Processing-Custom-Device/blob/master/Documentation/images/ConstantsChanged.JPG) 
 
 Some of the globals are called from more than one place, which means that the name needs to be changed only once and then just do the re-linking to the correct variable from the rest of the places. 
 
